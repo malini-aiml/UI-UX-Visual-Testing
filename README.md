@@ -1,48 +1,56 @@
+# UI/UX Visual Testing
 
-# Automated UI/UX Visual Testing System
+## Internship Details
 
-## Project Description
-A Python-based project that compares website screenshots
-and identifies visual differences.
+- **Intern ID:** CIS 1523
+- **Intern Name:** P.J. Malini
+- **Internship Duration:** 4 Weeks
+- **Project Name:** UI/UX Visual Testing
+
+## Project Scope
+
+The project focuses on automated UI/UX visual
+testing using Python. It captures website screenshots,
+compares baseline and current screenshots, detects
+visual differences and generates an HTML testing report.
 
 ## Objectives
-- Capture website screenshots.
-- Store baseline screenshots.
-- Compare original and modified images.
-- Detect changed pixels.
-- Generate visual testing reports.
 
-## Technologies
+1. Capture website screenshots.
+2. Store baseline screenshots.
+3. Compare website screenshots.
+4. Detect visual changes.
+5. Calculate visual difference percentage.
+6. Generate HTML testing reports.
+
+## Technologies Used
+
 - Python
 - HTML
 - CSS
-- JavaScript
 - Playwright
 - Pillow
 - NumPy
-- Matplotlib
+- Google Colab
 
-## Project Features
-1. Screenshot capture.
-2. Baseline image storage.
-3. Image comparison.
-4. Visual difference detection.
-5. HTML testing report.
+## Project Files
 
-## Project Structure
-- website: HTML website files.
-- screenshots: Original, current and difference images.
-- testing: Python testing code.
-- reports: HTML testing report.
-- docs: Project documentation.
+- index.html
+- current.html
+- visual_test.py
+- requirements.txt
+- baseline.png
+- current.png
+- difference.png
+- test_report.html
+- project_documentation.md
 
-## Testing
-The sample website header and footer colours
-were changed from navy blue to purple.
-The system detected the visual differences.
+## Project Output
 
-## Developer
-P.J. Malini
+The system successfully detects visual changes
+between the original and modified website screenshots.
 
-## Project Type
-Internship Project - Web Development
+## Conclusion
+
+This project demonstrates automated visual
+regression testing using Python and image processing.
